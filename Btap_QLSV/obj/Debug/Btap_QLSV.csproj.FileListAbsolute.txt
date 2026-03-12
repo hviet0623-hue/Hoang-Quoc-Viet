@@ -1,0 +1,11 @@
+D:\BK fullstack03\Btap_QLSV\Btap_QLSV\bin\Debug\Btap_QLSV.exe.config
+D:\BK fullstack03\Btap_QLSV\Btap_QLSV\bin\Debug\Btap_QLSV.exe
+D:\BK fullstack03\Btap_QLSV\Btap_QLSV\bin\Debug\Btap_QLSV.pdb
+D:\BK fullstack03\Btap_QLSV\Btap_QLSV\obj\Debug\Btap_QLSV.csproj.AssemblyReference.cache
+D:\BK fullstack03\Btap_QLSV\Btap_QLSV\obj\Debug\Btap_QLSV.Form1.resources
+D:\BK fullstack03\Btap_QLSV\Btap_QLSV\obj\Debug\Btap_QLSV.Properties.Resources.resources
+D:\BK fullstack03\Btap_QLSV\Btap_QLSV\obj\Debug\Btap_QLSV.UI.FrmMain.resources
+D:\BK fullstack03\Btap_QLSV\Btap_QLSV\obj\Debug\Btap_QLSV.csproj.GenerateResource.cache
+D:\BK fullstack03\Btap_QLSV\Btap_QLSV\obj\Debug\Btap_QLSV.csproj.CoreCompileInputs.cache
+D:\BK fullstack03\Btap_QLSV\Btap_QLSV\obj\Debug\Btap_QLSV.exe
+D:\BK fullstack03\Btap_QLSV\Btap_QLSV\obj\Debug\Btap_QLSV.pdb

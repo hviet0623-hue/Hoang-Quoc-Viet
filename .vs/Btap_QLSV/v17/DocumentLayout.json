@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BK fullstack03\\Btap_QLSV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2A40634-79D6-40FD-BD06-80A81C309050}|Btap_QLSV\\Btap_QLSV.csproj|d:\\bk fullstack03\\btap_qlsv\\btap_qlsv\\ui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F2A40634-79D6-40FD-BD06-80A81C309050}|Btap_QLSV\\Btap_QLSV.csproj|solutionrelative:btap_qlsv\\ui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2A40634-79D6-40FD-BD06-80A81C309050}|Btap_QLSV\\Btap_QLSV.csproj|d:\\bk fullstack03\\btap_qlsv\\btap_qlsv\\ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F2A40634-79D6-40FD-BD06-80A81C309050}|Btap_QLSV\\Btap_QLSV.csproj|solutionrelative:btap_qlsv\\ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "D:\\BK fullstack03\\Btap_QLSV\\Btap_QLSV\\UI\\FrmMain.cs",
+              "RelativeDocumentMoniker": "Btap_QLSV\\UI\\FrmMain.cs",
+              "ToolTip": "D:\\BK fullstack03\\Btap_QLSV\\Btap_QLSV\\UI\\FrmMain.cs [Design]",
+              "RelativeToolTip": "Btap_QLSV\\UI\\FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:14:01.44Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\BK fullstack03\\Btap_QLSV\\Btap_QLSV\\UI\\Form1.cs",
+              "RelativeDocumentMoniker": "Btap_QLSV\\UI\\Form1.cs",
+              "ToolTip": "D:\\BK fullstack03\\Btap_QLSV\\Btap_QLSV\\UI\\Form1.cs [Design]",
+              "RelativeToolTip": "Btap_QLSV\\UI\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:13:55.215Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
